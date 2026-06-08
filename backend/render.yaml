@@ -1,0 +1,23 @@
+services:
+  - type: web
+    name: smart-company-management-backend
+    env: node
+    region: oregon
+    plan: free
+    buildCommand: npm install
+    startCommand: npm start
+    envVars:
+      - key: PORT
+        value: 10000
+      - key: JWT_SECRET
+        generateValue: true
+      - key: DB_TYPE
+        value: mysql
+      - key: DB_HOST
+        value: localhost
+      - key: DB_USER
+        value: root
+      - key: DB_PASS
+        value: password
+      - key: DB_NAME
+        value: company_management

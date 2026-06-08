@@ -1,0 +1,13 @@
+{
+  "name": "management-system",
+  "private": true,
+  "type": "module",
+  "workspaces": [
+    "backend",
+    "frontend"
+  ],
+  "scripts": {
+    "build": "npm --prefix frontend run build",
+    "test": "node validate.js"
+  }
+}
